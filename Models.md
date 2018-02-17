@@ -18,6 +18,10 @@
 * surname
   * Text
 
+# sex
+* name
+  * Text
+
 # tournament
 * name
   * Text
